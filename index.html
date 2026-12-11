@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ashen Wijesingha | Cybersecurity Analyst &amp; Software Engineer | Colombo, Sri Lanka</title>
 <meta name="description" content="Ashen Wijesingha — Cybersecurity Analyst at EGUARDIAN and full-stack software engineer. DevSecOps, endpoint and data protection, security ratings, and open-source tools. Colombo, Sri Lanka.">
 <meta name="author" content="Ashen Wijesingha">
@@ -100,7 +100,8 @@ img,svg{display:block}
 .lead strong{color:var(--text);font-weight:600}
 .meta{margin-top:26px;font-size:15px;color:var(--muted)}
 .term{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:8px 14px;border-radius:10px}
-.term{max-width:100%;white-space:nowrap;overflow:hidden}
+.term{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:clip}
+#typed{display:inline-block;max-width:calc(100vw - 150px);overflow:hidden;vertical-align:bottom;white-space:nowrap}
 .term .p{color:var(--green)}
 .caret{display:inline-block;width:8px;height:15px;background:var(--blue);vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
@@ -167,7 +168,7 @@ section.sec{padding:130px 0}
 .g2{grid-template-columns:repeat(2,1fr)}
 .g4{grid-template-columns:repeat(4,1fr)}
 @media (max-width:980px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:640px){.g3,.g2,.g4{grid-template-columns:1fr}}
+@media (max-width:540px){.g3,.g2,.g4{grid-template-columns:1fr}}
 .card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .35s var(--ease),background .35s,border-color .35s;overflow:hidden;text-align:left}
 .card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(41,151,255,.12),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
 .card:hover{transform:translateY(-4px);background:var(--card-hover);border-color:var(--line-2)}
@@ -292,6 +293,99 @@ footer a:hover{color:#fff}
 /* progress bar */
 #prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--blue-2),var(--blue));z-index:101}
 
+
+/* ============ MOBILE & RESPONSIVE REFINEMENTS ============ */
+html{-webkit-tap-highlight-color:transparent}
+body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.nav{height:calc(52px + env(safe-area-inset-top));padding-top:env(safe-area-inset-top)}
+.mobile{top:calc(52px + env(safe-area-inset-top));max-height:calc(100dvh - 52px - env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain}
+.brand{min-height:44px}
+.burger{width:44px;height:44px;font-size:18px;display:none;place-items:center}
+.scroll-cue{padding:12px}
+.cinfo a,.cinfo span{display:inline-flex;align-items:center;min-height:44px}
+footer{padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+footer nav a{display:inline-flex;align-items:center;min-height:36px}
+.card p,.tl li,.intro{overflow-wrap:break-word;hyphens:manual}
+@media (max-width:1020px){.burger{display:grid}}
+/* touch devices: no sticky hover lift */
+@media (hover:none){.card:hover,.btn:hover,.socials a:hover{transform:none}.card:hover::before{opacity:0}.card:active{transform:scale(.985)}}
+/* tablets */
+@media (max-width:980px){section.sec{padding:100px 0}.split{gap:48px}}
+/* phones */
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  section.sec{padding:76px 0}
+  .h2{font-size:clamp(32px,9.6vw,46px);letter-spacing:-.035em}
+  .h2 br{display:none}
+  .h2 .soft::before{content:" "}
+  .intro{font-size:17px}
+  .grid,.plat,.tl,.stack,.trio,.cgrid{margin-top:36px}
+  .card{padding:24px}
+  .hero{padding:96px 20px 84px}
+  .hero .eyebrow{font-size:12px;letter-spacing:.07em;line-height:1.6}
+  .hero h1{font-size:clamp(46px,15.5vw,80px);margin-bottom:22px}
+  .lead{font-size:clamp(19px,5.6vw,24px)}
+  .lead br{display:none}
+  .meta{font-size:14px}
+  .term{font-size:11.5px;padding:7px 12px;gap:6px}
+  .btns{gap:10px;margin-top:28px}
+  .btns .btn{flex:1 1 calc(50% - 10px);justify-content:center;padding:13px 16px;min-height:48px}
+  .btns .btn.primary{flex-basis:100%}
+  .sub-btns a{min-height:40px}
+  .stats-grid{padding:48px 0}
+  .stat b{font-size:clamp(36px,11vw,48px)}
+  .stat > span{font-size:13px}
+  .strip{font-size:13px}
+  .strip .wrap{flex-direction:column;align-items:center;text-align:center;gap:6px}
+  .tl article{padding:28px 0}
+  .tl h3{font-size:21px}
+  .plat > div{padding:24px}
+  .cloud span{font-size:12px}
+  .big{font-size:clamp(68px,22vw,110px)}
+  .checks li{font-size:15.5px}
+  .trio b{font-size:46px}
+  .quote{padding:20px;font-size:15.5px}
+  .sub{margin-top:52px}
+  .ach span,.ach a{font-size:13px!important}
+  .chips a{font-size:13px;padding:9px 14px}
+  .cinfo{flex-direction:column;align-items:center;gap:0}
+  footer .wrap{flex-direction:column;text-align:center}
+  footer nav{justify-content:center;gap:6px 16px}
+}
+/* very small phones (iPhone SE 1st gen, Galaxy Fold folded) */
+@media (max-width:360px){
+  .wrap{padding:0 16px}
+  .hero{padding-left:16px;padding-right:16px}
+  .btns .btn{flex-basis:100%}
+  .card{padding:20px}
+  .stats-grid{column-gap:8px}
+  .field .story .top{flex-wrap:wrap;gap:10px}
+  .tags .tag{font-size:12px}
+  .term{font-size:10.5px;padding:6px 10px;gap:5px}
+  .caret{width:6px;height:12px}
+}
+/* phones in landscape: short screens */
+@media (max-height:500px) and (orientation:landscape){
+  .hero{min-height:auto;padding:84px 24px 64px}
+  .hero h1{font-size:clamp(44px,9vw,72px);margin-bottom:16px}
+  .hero .eyebrow{margin-bottom:12px}
+  .meta,.term{margin-top:14px}
+  .btns{margin-top:20px}
+  .scroll-cue{display:none}
+  section.sec{padding:70px 0}
+  .split{grid-template-columns:1fr 1.2fr;gap:32px}
+  .split.rev{grid-template-columns:1.2fr 1fr}
+  .split.rev .callout{order:0}
+  .cgrid{grid-template-columns:repeat(3,1fr)}
+  .trio{grid-template-columns:repeat(3,1fr)}
+}
+/* mid-size: two-up layouts for large phones in landscape & small tablets */
+@media (min-width:541px) and (max-width:760px){
+  .cgrid{grid-template-columns:repeat(3,1fr)}.cc{padding:26px 14px}
+  .trio{grid-template-columns:repeat(3,1fr)}.trio .card{padding:30px 14px}.trio b{font-size:42px}
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rise,.rv{opacity:1;transform:none;filter:none}
@@ -328,7 +422,7 @@ footer a:hover{color:#fff}
   <div class="hero-in">
     <p class="eyebrow rise" style="animation-delay:.1s">Cybersecurity Analyst · Software Engineer · DevSecOps</p>
     <h1 class="rise" style="animation-delay:.25s"><span>Ashen</span><span>Wijesingha</span></h1>
-    <p class="lead rise" style="animation-delay:.45s"><strong>Securing systems</strong> by day,<br>shipping open-source software by night.</p>
+    <p class="lead rise" style="animation-delay:.45s"><strong>Securing systems</strong> by day, <br>shipping open-source software by night.</p>
     <p class="meta rise" style="animation-delay:.6s">Cybersecurity Analyst at EGUARDIAN · Colombo, Sri Lanka · Remote or on-site</p>
     <div class="rise" style="animation-delay:.7s"><span class="term mono"><span class="p">ashen@sec:~$</span> <span id="typed"></span><span class="caret"></span></span></div>
     <div class="btns rise" style="animation-delay:.85s">
@@ -711,7 +805,7 @@ footer a:hover{color:#fff}
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = c.offsetWidth; H = c.offsetHeight;
     c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
-    var n = Math.round(W * H / 5200); stars = [];
+    var n = Math.min(420, Math.round(W * H / (W < 640 ? 4200 : 5200))); stars = [];
     for (var i = 0; i < n; i++) stars.push({x:Math.random()*W, y:Math.random()*H, r:Math.random()*1.25+.2, z:Math.random()*.8+.2, t:Math.random()*Math.PI*2, s:Math.random()*.02+.004});
   }
   var shoot = null;
@@ -738,12 +832,18 @@ footer a:hover{color:#fff}
   }
   var heroVisible = true;
   size(); draw();
-  window.addEventListener('resize', size);
+  var lastW = window.innerWidth; window.addEventListener('resize', function(){ if (Math.abs(window.innerWidth - lastW) > 40 || c.offsetHeight > H + 120){ lastW = window.innerWidth; size(); } });
   window.addEventListener('mousemove', function(e){ mx = e.clientX; my = e.clientY; }, {passive:true});
   new IntersectionObserver(function(e){ var was = heroVisible; heroVisible = e[0].isIntersecting; if (heroVisible && !was) requestAnimationFrame(draw); }).observe(document.querySelector('.hero'));
 
   /* ---- Typed terminal ---- */
-  var lines = ['nmap --top-ports 100 attack-surface','run sast --pipeline main','deploy safetica --policy dlp-strict','git push origin open-source'], li = 0, ci = 0, del = false, el = document.getElementById('typed');
+  var longLines = ['nmap --top-ports 100 attack-surface','run sast --pipeline main','deploy safetica --policy dlp-strict','git push origin open-source'],
+      midLines = ['nmap -F attack-surface','sast --scan main','safetica --dlp strict','git push origin main'],
+      shortLines = ['nmap -F target','sast --scan','dlp --enforce','git push'],
+      li = 0, ci = 0, del = false, el = document.getElementById('typed'), term = el.parentNode;
+  function pickLines(){ var w = window.innerWidth; return w < 380 ? shortLines : w < 520 ? midLines : longLines; }
+  var lines = pickLines();
+  window.addEventListener('resize', function(){ var n = pickLines(); if (n !== lines){ lines = n; ci = Math.min(ci, lines[li].length); } });
   function type(){
     var w = lines[li];
     if (reduce){ el.textContent = w; return; }
@@ -788,8 +888,11 @@ footer a:hover{color:#fff}
   var prog = document.getElementById('prog');
   window.addEventListener('scroll', function(){ var h = document.documentElement; prog.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%'; }, {passive:true});
   var burger = document.getElementById('burger'), mob = document.getElementById('mobile');
-  burger.addEventListener('click', function(){ var o = mob.classList.toggle('open'); burger.setAttribute('aria-expanded', o); burger.textContent = o ? '✕' : '☰'; });
-  mob.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mob.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.textContent = '☰'; }); });
+  function setMenu(o){ mob.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); burger.textContent = o ? '✕' : '☰'; document.body.style.overflow = o ? 'hidden' : ''; }
+  burger.addEventListener('click', function(){ setMenu(!mob.classList.contains('open')); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') setMenu(false); });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 1020) setMenu(false); });
+  mob.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ setMenu(false); }); });
 })();
 </script>
 </body>
