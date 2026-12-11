@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashen Wijesingha | Cybersecurity Analyst &amp; Software Engineer | Colombo, Sri Lanka</title>
+<meta name="description" content="Ashen Wijesingha — Cybersecurity Analyst at EGUARDIAN and full-stack software engineer. DevSecOps, endpoint and data protection, security ratings, and open-source tools. Colombo, Sri Lanka.">
+<meta name="author" content="Ashen Wijesingha">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://ashenwijesingha.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ashen Wijesingha | Cybersecurity Analyst & Software Engineer">
+<meta property="og:description" content="Securing systems. Shipping software. DevSecOps, endpoint & data protection, and open source from Colombo, Sri Lanka.">
+<meta property="og:url" content="https://ashenwijesingha.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='%232997ff'%3EAW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ashen Wijesingha",
+  "jobTitle": "Cybersecurity Analyst & Software Engineer",
+  "worksFor": {"@type": "Organization", "name": "EGUARDIAN"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Colombo", "addressCountry": "LK"},
+  "email": "mailto:inbox.ashen@gmail.com",
+  "url": "https://ashenwijesingha.github.io/",
+  "alumniOf": [{"@type": "CollegeOrUniversity", "name": "SLIIT"}, {"@type": "CollegeOrUniversity", "name": "University of Colombo School of Computing"}],
+  "sameAs": [
+    "https://github.com/AshenWijesingha",
+    "https://www.linkedin.com/in/ashen-wijesingha",
+    "https://medium.com/@a.d.wijesingha",
+    "https://orcid.org/0000-0001-7214-794X"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#000;
+  --bg-2:#0a0a0c;
+  --bg-3:#111113;
+  --card:#141416;
+  --card-hover:#1b1b1f;
+  --line:rgba(255,255,255,.08);
+  --line-2:rgba(255,255,255,.14);
+  --text:#f5f5f7;
+  --muted:#a1a1a6;
+  --dim:#6e6e73;
+  --blue:#2997ff;
+  --blue-2:#0071e3;
+  --green:#30d158;
+  --radius:20px;
+  --max:1120px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+::selection{background:var(--blue);color:#fff}
+.skip{position:absolute;left:-999px;top:8px;background:var(--blue);color:#fff;padding:8px 14px;border-radius:8px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;height:52px;background:rgba(0,0,0,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1280px;margin:0 auto;height:100%;padding:0 16px;display:flex;align-items:center;gap:20px}
+.brand{font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.brand .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(48,209,88,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(48,209,88,.55)}70%{box-shadow:0 0 0 8px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
+.links{display:flex;list-style:none;gap:2px;margin:0 auto}
+.links a{font-size:12.5px;color:#d2d2d7;padding:6px 9px;border-radius:8px;transition:color .2s,background .2s}
+.links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.links a.active{color:#fff}
+.nav-cta{background:var(--blue-2);color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:980px;white-space:nowrap;transition:background .2s,transform .2s}
+.nav-cta:hover{background:#0077ed;transform:translateY(-1px)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line-2);color:#fff;width:36px;height:36px;border-radius:10px;cursor:pointer;font-size:16px}
+.mobile{display:none;position:fixed;top:52px;left:0;right:0;z-index:99;background:rgba(0,0,0,.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--line);padding:12px 24px 24px}
+.mobile.open{display:block;animation:drop .25s var(--ease)}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.mobile a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-size:17px;color:#e8e8ed}
+@media (max-width:1020px){.links,.nav-cta{display:none}.burger{display:block}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:110px 24px 90px}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 45%,rgba(41,151,255,.13),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse 55% 50% at 50% 50%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 55% 50% at 50% 50%,#000 20%,transparent 75%);pointer-events:none}
+.hero-in{position:relative;z-index:2;max-width:980px}
+.eyebrow{font-size:14px;font-weight:500;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(56px,11vw,132px);font-weight:700;line-height:.95;letter-spacing:-.045em;margin-bottom:30px}
+.hero h1 span{display:block;background:linear-gradient(180deg,#fff 30%,#9a9aa0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(22px,3.2vw,34px);font-weight:500;line-height:1.2;letter-spacing:-.02em;color:var(--dim);max-width:780px;margin:0 auto}
+.lead strong{color:var(--text);font-weight:600}
+.meta{margin-top:26px;font-size:15px;color:var(--muted)}
+.term{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:13px;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);padding:8px 14px;border-radius:10px}
+.term{max-width:100%;white-space:nowrap;overflow:hidden}
+.term .p{color:var(--green)}
+.caret{display:inline-block;width:8px;height:15px;background:var(--blue);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:500;padding:13px 24px;border-radius:980px;border:1px solid var(--line-2);color:#fff;transition:all .25s var(--ease)}
+.btn:hover{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06);transform:translateY(-2px)}
+.btn.primary{background:var(--blue-2);border-color:var(--blue-2)}
+.btn.primary:hover{background:#0077ed;box-shadow:0 10px 30px -10px rgba(0,113,227,.8)}
+.btn svg{width:17px;height:17px}
+.sub-btns{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:20px;font-size:14px}
+.sub-btns a{color:var(--blue);display:inline-flex;align-items:center;gap:6px}
+.sub-btns a:hover{text-decoration:underline}
+.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);z-index:2;color:var(--dim);animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+/* hero entrance */
+.rise{opacity:0;transform:translateY(24px);filter:blur(6px);animation:rise 1.1s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none;filter:none}}
+
+/* ---------- STATS ---------- */
+.stats{background:var(--bg-3);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(5,1fr);padding:64px 0}
+.stat{text-align:center;padding:0 12px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-size:clamp(40px,5.2vw,62px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.stat b i{font-style:normal;color:var(--blue)}
+.stat > span{display:block;margin-top:14px;font-size:14px;color:var(--muted);line-height:1.4}
+.strip{border-bottom:1px solid var(--line);padding:22px 0;font-size:14px;color:var(--muted)}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px}
+.strip strong{color:var(--text);font-weight:600}
+.strip .sep{color:var(--dim)}
+@media (max-width:860px){.stats-grid{grid-template-columns:repeat(2,1fr);row-gap:40px}.stat:nth-child(odd){border-left:0}.stat:last-child{grid-column:1/-1}.strip .sep{display:none}}
+
+/* ---------- SECTIONS ---------- */
+section.sec{padding:130px 0}
+.alt{background:var(--bg-2)}
+.h2{font-size:clamp(40px,6.4vw,76px);font-weight:700;line-height:1.02;letter-spacing:-.04em;margin:14px 0 22px}
+.h2 .soft{color:var(--dim)}
+.intro{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:720px;line-height:1.5}
+.center{text-align:center}.center .intro,.contact .intro{margin:0 auto}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}.rv.d4{transition-delay:.32s}.rv.d5{transition-delay:.4s}
+
+/* timeline */
+.tl{margin-top:56px;border-top:1px solid var(--line)}
+.tl article{display:grid;grid-template-columns:240px 1fr;gap:28px;padding:38px 0;border-bottom:1px solid var(--line)}
+.tl .when{font-size:15px;color:var(--muted);line-height:1.6}
+.tl .when em{display:block;font-style:normal;color:var(--dim)}
+.tl .badge{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:12px;font-weight:600;color:var(--green);background:rgba(48,209,88,.1);border:1px solid rgba(48,209,88,.25);padding:3px 10px;border-radius:99px}
+.tl h3{font-size:24px;font-weight:600;letter-spacing:-.02em}
+.tl h4{font-size:16px;font-weight:500;color:var(--blue);margin:4px 0 14px}
+.tl ul{list-style:none}
+.tl li{position:relative;padding-left:20px;margin:8px 0;color:#d2d2d7}
+.tl li::before{content:"";position:absolute;left:2px;top:.68em;width:6px;height:6px;border-radius:50%;background:var(--dim)}
+.note{margin-top:28px;font-size:15px;color:var(--dim)}
+.note a{color:var(--blue)}
+@media (max-width:760px){.tl article{grid-template-columns:1fr;gap:10px}}
+
+/* cards */
+.grid{display:grid;gap:18px;margin-top:56px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.g3,.g4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2,.g4{grid-template-columns:1fr}}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .35s var(--ease),background .35s,border-color .35s;overflow:hidden;text-align:left}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(41,151,255,.12),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover{transform:translateY(-4px);background:var(--card-hover);border-color:var(--line-2)}
+.card:hover::before{opacity:1}
+.ico{font-size:34px;line-height:1;margin-bottom:20px}
+.card h3{font-size:21px;font-weight:600;letter-spacing:-.02em;margin-bottom:10px}
+.card p{font-size:15.5px;color:var(--muted);line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+.tag{font-size:12.5px;color:#d2d2d7;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:4px 10px;border-radius:99px}
+
+/* platform blocks */
+.plat{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.plat > div{background:var(--bg-2);padding:32px;transition:background .3s}
+.plat > div:hover{background:#0f0f12}
+.plat h3{font-size:19px;font-weight:600;letter-spacing:-.015em;margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.plat .role{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.plat p{font-size:15px;color:var(--muted)}
+.plat p strong{color:var(--text);font-weight:500}
+@media (max-width:900px){.plat{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.plat{grid-template-columns:1fr}}
+.cloud{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.cloud span{font-size:13px;color:var(--muted);border:1px solid var(--line);padding:6px 12px;border-radius:99px;transition:all .25s}
+.cloud span:hover{color:#fff;border-color:var(--blue);background:rgba(41,151,255,.08)}
+
+/* split callout */
+.split{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:center}
+.split.rev{grid-template-columns:1.15fr 1fr}
+.big{font-size:clamp(76px,12vw,150px);font-weight:800;letter-spacing:-.06em;line-height:.9;background:linear-gradient(135deg,#fff 10%,var(--blue) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big-cap{font-size:clamp(20px,2.4vw,26px);font-weight:600;letter-spacing:-.02em;margin-top:18px;color:var(--muted);line-height:1.25}
+.big-cap b{color:var(--text);font-weight:600}
+.checks{list-style:none;margin-top:28px}
+.checks li{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);color:#d2d2d7}
+.checks li:last-child{border-bottom:0}
+.checks li::before{content:"";flex:0 0 20px;height:20px;margin-top:2px;border-radius:50%;background:rgba(41,151,255,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%232997ff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+.checks strong{color:#fff;font-weight:600}
+@media (max-width:880px){.split,.split.rev{grid-template-columns:1fr;gap:40px}.split.rev .callout{order:-1}}
+
+/* field notes */
+.story .k{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:18px 0 6px}
+.story .k:first-of-type{margin-top:0}
+.story .out{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;font-weight:600;color:var(--green)}
+
+.field .story{display:flex;flex-direction:column;border-top:2px solid color-mix(in srgb,var(--c) 70%,transparent)}
+.field .story .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.field .story .ico{font-size:30px;margin:0}
+.field .story .kind{font-size:11.5px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);border:1px solid color-mix(in srgb,var(--c) 30%,transparent);padding:4px 10px;border-radius:99px}
+.field .story .tags{margin-top:auto;padding-top:20px}
+.field .story .out{margin-top:18px;padding-top:18px}
+.field .story::before{background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c) 14%,transparent),transparent 45%)}
+
+/* lead stats */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.trio .card{text-align:center;padding:40px 24px}
+.trio b{display:block;font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.trio b i{font-style:normal;color:var(--blue)}
+.trio .card > span{display:block;margin-top:12px;font-size:15px;color:var(--muted)}
+@media (max-width:760px){.trio{grid-template-columns:1fr}}
+.quote{margin-top:30px;padding:26px 30px;border-left:3px solid var(--blue);background:rgba(41,151,255,.05);border-radius:0 14px 14px 0;color:#d2d2d7;font-size:16.5px}
+.quote strong{color:#fff}
+
+/* stack table */
+.stack{width:100%;margin-top:56px;border-collapse:collapse}
+.stack tr{border-bottom:1px solid var(--line);transition:background .25s}
+.stack tr:hover{background:rgba(255,255,255,.025)}
+.stack th{text-align:left;font-weight:600;font-size:15px;padding:22px 24px 22px 0;width:250px;vertical-align:top;color:#fff}
+.stack td{padding:22px 0;color:var(--muted);font-size:15.5px;line-height:1.75}
+.stack td b{color:#e8e8ed;font-weight:500}
+@media (max-width:700px){.stack th,.stack td{display:block;width:auto;padding:0}.stack th{padding-top:20px;padding-bottom:6px}.stack td{padding-bottom:20px}}
+
+/* creds */
+.cred{text-align:left}
+.cred .ico{font-size:30px;margin-bottom:16px}
+.cred h3{font-size:18px}
+.cred .by{font-size:14px;color:var(--muted)}
+.cred .st{display:inline-block;margin-top:16px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;color:var(--green);background:rgba(48,209,88,.1);border:1px solid rgba(48,209,88,.22)}
+.cred .st.b{color:var(--blue);background:rgba(41,151,255,.1);border-color:rgba(41,151,255,.25)}
+.sub{margin-top:72px;font-size:13px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+@media (max-width:700px){.edu{grid-template-columns:1fr}}
+.edu .card{display:flex;gap:18px;align-items:flex-start;padding:26px}
+.edu .ico{margin:0;font-size:30px}
+.edu h3{font-size:17px;margin-bottom:4px}
+.edu p{font-size:14.5px}
+.ach{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ach span{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#d2d2d7;background:var(--card);border:1px solid var(--line);padding:9px 15px;border-radius:12px}
+
+/* projects */
+.proj{display:flex;flex-direction:column;height:100%}
+.proj .kind{font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.proj p{flex:1}
+.proj .go{margin-top:22px;font-size:14.5px;font-weight:500;color:var(--blue);display:inline-flex;align-items:center;gap:6px;transition:gap .25s}
+.proj:hover .go{gap:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips a{font-size:14px;color:#d2d2d7;border:1px solid var(--line-2);padding:8px 16px;border-radius:99px;transition:all .25s}
+.chips a:hover{color:#fff;border-color:var(--blue);background:rgba(41,151,255,.1)}
+.chips a.all{color:var(--blue);border-color:rgba(41,151,255,.4)}
+.tagline{margin-top:30px;color:var(--dim);font-size:15px}
+
+/* contact */
+.contact{text-align:center;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;left:50%;top:0;width:900px;height:500px;transform:translateX(-50%);background:radial-gradient(ellipse at center top,rgba(41,151,255,.16),transparent 65%);pointer-events:none}
+.contact .wrap{position:relative}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:56px auto 0;max-width:960px}
+@media (max-width:760px){.cgrid{grid-template-columns:1fr}}
+.cc{text-align:center;padding:34px 24px}
+.cc .ico{margin:0 auto 16px;width:52px;height:52px;border-radius:14px;background:rgba(41,151,255,.12);display:grid;place-items:center;font-size:0}
+.cc .ico svg{width:24px;height:24px;color:var(--blue)}
+.cc h3{font-size:18px;margin-bottom:6px}
+.cc p{font-size:14.5px;word-break:break-word}
+.cinfo{margin-top:36px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 26px}
+.cinfo a:hover{color:#fff}
+.socials{display:flex;justify-content:center;gap:10px;margin-top:28px;flex-wrap:wrap}
+.socials a{width:44px;height:44px;border-radius:12px;border:1px solid var(--line-2);display:grid;place-items:center;color:#d2d2d7;transition:all .25s}
+.socials a:hover{color:#fff;border-color:var(--blue);background:rgba(41,151,255,.1);transform:translateY(-2px)}
+.socials svg{width:19px;height:19px}
+
+footer{border-top:1px solid var(--line);padding:40px 0;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:18px}
+footer a:hover{color:#fff}
+
+/* progress bar */
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--blue-2),var(--blue));z-index:101}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rise,.rv{opacity:1;transform:none;filter:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="prog" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Primary">
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span>Ashen Wijesingha</a>
+    <ul class="links">
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#platforms">Platforms</a></li>
+      <li><a href="#field">Field Work</a></li>
+      <li><a href="#stack">Tech Stack</a></li>
+      <li><a href="#credentials">Credentials</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="mailto:inbox.ashen@gmail.com">Contact →</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile">☰</button>
+  </div>
+</nav>
+<div class="mobile" id="mobile">
+  <a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#platforms">Platforms</a><a href="#field">Field Work</a><a href="#stack">Tech Stack</a><a href="#credentials">Credentials</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</div>
+
+<header class="hero" id="top">
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <p class="eyebrow rise" style="animation-delay:.1s">Cybersecurity Analyst · Software Engineer · DevSecOps</p>
+    <h1 class="rise" style="animation-delay:.25s"><span>Ashen</span><span>Wijesingha</span></h1>
+    <p class="lead rise" style="animation-delay:.45s"><strong>Securing systems</strong> by day,<br>shipping open-source software by night.</p>
+    <p class="meta rise" style="animation-delay:.6s">Cybersecurity Analyst at EGUARDIAN · Colombo, Sri Lanka · Remote or on-site</p>
+    <div class="rise" style="animation-delay:.7s"><span class="term mono"><span class="p">ashen@sec:~$</span> <span id="typed"></span><span class="caret"></span></span></div>
+    <div class="btns rise" style="animation-delay:.85s">
+      <a class="btn primary" href="mailto:inbox.ashen@gmail.com">Get in Touch</a>
+      <a class="btn" href="https://www.linkedin.com/in/ashen-wijesingha" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://medium.com/@a.d.wijesingha" target="_blank" rel="noopener">Medium</a>
+    </div>
+    <div class="sub-btns rise" style="animation-delay:1s">
+      <a href="https://wa.me/94784464128" target="_blank" rel="noopener">WhatsApp ↗</a>
+      <a href="#projects">Open Source ↓</a>
+      <a href="https://orcid.org/0000-0001-7214-794X" target="_blank" rel="noopener">ORCID ↗</a>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#main" aria-label="Scroll down"><svg width="34" height="18" viewBox="0 0 34 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l15 13L32 2"/></svg></a>
+</header>
+
+<main id="main">
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat rv"><b><span data-count="287">287</span><i>+</i></b><span>Public GitHub<br>Repositories</span></div>
+      <div class="stat rv d1"><b><span data-count="501">501</span><i>+</i></b><span>Stars Earned<br>on GitHub</span></div>
+      <div class="stat rv d2"><b><span data-count="5">5</span></b><span>Security Platforms<br>Deployed &amp; Supported</span></div>
+      <div class="stat rv d3"><b><span data-count="20">20</span><i>+</i></b><span>Languages, Frameworks<br>&amp; Tools in Use</span></div>
+      <div class="stat rv d4"><b><span data-count="2">2</span><i>×</i></b><span>BSc Degrees<br>SLIIT · UCSC</span></div>
+    </div>
+  </div>
+  <div class="strip" aria-label="Summary">
+    <div class="wrap">
+      <span><strong>Colombo</strong> · Sri Lanka</span><span class="sep">•</span>
+      <span><strong>Cybersecurity</strong> / DevSecOps</span><span class="sep">•</span>
+      <span><strong>Certified Engineer</strong> SecurityScorecard · Safetica</span><span class="sep">•</span>
+      <span><strong>Full-stack</strong> developer</span><span class="sep">•</span>
+      <span>EN · SI</span>
+    </div>
+  </div>
+
+  <!-- EXPERIENCE -->
+  <section class="sec" id="experience" aria-labelledby="exp-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Experience</p>
+      <h2 class="h2 rv d1" id="exp-h">What I secure and ship.</h2>
+      <div class="tl">
+        <article class="rv">
+          <div class="when">Present<em>Colombo, Sri Lanka</em><span class="badge">● Current role</span></div>
+          <div>
+            <h3>Cybersecurity Analyst</h3>
+            <h4>EGUARDIAN</h4>
+            <ul>
+              <li>Certified engineer for SecurityScorecard and Safetica DLP in Sri Lanka. Deploys, tunes and supports both for customers.</li>
+              <li>Works with ESET, CloudDefense.AI and Aikido Security across endpoint, cloud and application security.</li>
+              <li>Runs site visits, product demos, proof-of-concepts and technical presentations for enterprise and public-sector buyers.</li>
+              <li>Writes technical compliance responses for security tenders, and incident and security reports for managed customers.</li>
+              <li>Builds DevSecOps into CI/CD with SAST/DAST gates, Python automation, threat modelling and SIEM monitoring.</li>
+              <li>Delivers cybersecurity awareness training, first in-house and now for customers.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="rv">
+          <div class="when">Internship<em>Colombo, Sri Lanka</em></div>
+          <div>
+            <h3>Site Reliability Engineer Intern</h3>
+            <h4>Wiley Sri Lanka</h4>
+            <ul>
+              <li>Built web features with React and Node.js inside an Agile delivery team.</li>
+              <li>Set up monitoring and observability so issues surfaced before users noticed them.</li>
+              <li>Learned production habits early: on-call hygiene, runbooks and blameless reviews.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="rv">
+          <div class="when">Ongoing<em>GitHub · Medium</em></div>
+          <div>
+            <h3>Open Source Developer &amp; Researcher</h3>
+            <h4>Independent</h4>
+            <ul>
+              <li>Maintains 287+ public repositories: security tools, web apps, PWAs, browser extensions and ML experiments.</li>
+              <li>Ships free tools for Sri Lankan users, from PDPA readiness checks to transit maps and health apps.</li>
+              <li>Writes technical articles on Medium and keeps an ORCID research profile.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <p class="note rv">Full history and references are on <a href="https://www.linkedin.com/in/ashen-wijesingha" target="_blank" rel="noopener">LinkedIn</a>. Happy to <a href="mailto:inbox.ashen@gmail.com">send a CV by email</a>.</p>
+    </div>
+  </section>
+
+  <!-- EXPERTISE -->
+  <section class="sec alt" id="expertise" aria-labelledby="ex-h">
+    <div class="wrap center">
+      <p class="eyebrow rv">Core Disciplines</p>
+      <h2 class="h2 rv d1" id="ex-h">Security built in.<br><span class="soft">Not bolted on.</span></h2>
+      <p class="intro rv d2">Six areas I work in every week, from the customer's endpoint to the developer's pipeline.</p>
+      <div class="grid g3">
+        <div class="card rv"><div class="ico">🛡️</div><h3>Endpoint &amp; EDR</h3><p>Rollouts, policy design and migrations for business endpoints, including on-prem to cloud console moves.</p><div class="tags"><span class="tag">ESET PROTECT</span><span class="tag">EDR</span><span class="tag">Patch mgmt</span></div></div>
+        <div class="card rv d1"><div class="ico">🔐</div><h3>Data Loss Prevention</h3><p>Data-flow discovery, classification and blocking policies that protect sensitive data without stopping the business.</p><div class="tags"><span class="tag">Safetica</span><span class="tag">DLP</span><span class="tag">Insider risk</span></div></div>
+        <div class="card rv d2"><div class="ico">📡</div><h3>Attack Surface &amp; Ratings</h3><p>Outside-in risk views of an organisation and its vendors, with clear remediation priorities for leadership.</p><div class="tags"><span class="tag">SecurityScorecard</span><span class="tag">EASM</span><span class="tag">TPRM</span></div></div>
+        <div class="card rv"><div class="ico">⚙️</div><h3>DevSecOps</h3><p>Security gates in CI/CD so findings show up in the pull request, not the incident report.</p><div class="tags"><span class="tag">SAST/DAST</span><span class="tag">Aikido</span><span class="tag">GitHub Actions</span></div></div>
+        <div class="card rv d1"><div class="ico">☁️</div><h3>Cloud Security</h3><p>Posture and workload protection across AWS, GCP and Azure, from misconfiguration to container risk.</p><div class="tags"><span class="tag">CloudDefense.AI</span><span class="tag">CSPM</span><span class="tag">AWS</span><span class="tag">GCP</span></div></div>
+        <div class="card rv d2"><div class="ico">🎓</div><h3>Awareness &amp; Enablement</h3><p>Phishing awareness and security habits training that staff actually remember, plus clear docs and demos.</p><div class="tags"><span class="tag">Training</span><span class="tag">Phishing sims</span><span class="tag">Demos</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORMS -->
+  <section class="sec" id="platforms" aria-labelledby="pl-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Security Platforms · Deployment · Support</p>
+      <h2 class="h2 rv d1" id="pl-h">The tools I put<br><span class="soft">in front of customers.</span></h2>
+      <p class="intro rv d2">I don't just demo security products. I size them, deploy them, tune them and stay on the line when something fires.</p>
+      <div class="plat rv d2">
+        <div><p class="role">Certified Engineer</p><h3>SecurityScorecard</h3><p><strong>Security ratings</strong>, vendor risk and <strong>attack surface</strong> intelligence for organisations and their supply chains.</p></div>
+        <div><p class="role">Certified Engineer</p><h3>Safetica</h3><p><strong>DLP</strong> and insider risk: data discovery, classification, policy enforcement and <strong>compliance reporting</strong>.</p></div>
+        <div><p class="role">Partner Engineer</p><h3>ESET PROTECT</h3><p><strong>Endpoint protection</strong> and EDR, including <strong>cloud and virtual appliance migrations</strong> for existing estates.</p></div>
+        <div><p class="role">Partner Engineer</p><h3>CloudDefense.AI</h3><p><strong>CNAPP</strong>: cloud posture, workload and code scanning in one view across multi-cloud.</p></div>
+        <div><p class="role">Partner Engineer</p><h3>Aikido Security</h3><p><strong>Developer-first AppSec</strong>: SAST, SCA, secrets and IaC scanning wired into the pipeline.</p></div>
+        <div><p class="role">Hands-on</p><h3>SIEM &amp; Response</h3><p><strong>Monitoring</strong>, triage and <strong>incident response</strong> with written reports customers can act on.</p></div>
+      </div>
+      <div class="cloud rv" aria-label="Keywords">
+        <span>Cybersecurity</span><span>DevSecOps</span><span>SAST</span><span>DAST</span><span>DLP</span><span>EDR</span><span>XDR</span><span>EASM</span><span>CSPM</span><span>CNAPP</span><span>SIEM</span><span>Incident Response</span><span>Threat Modelling</span><span>Vulnerability Assessment</span><span>OWASP Top 10</span><span>Penetration Testing</span><span>Zero Trust</span><span>Firewalls</span><span>VPN</span><span>PDPA</span><span>Security Awareness</span><span>Pre-sales Engineering</span><span>Tender Compliance</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALLOUT: DEVSECOPS -->
+  <section class="sec alt" aria-labelledby="ds-h">
+    <div class="wrap split">
+      <div class="callout rv">
+        <div class="big">Shift<br>left.</div>
+        <p class="big-cap">Security in the pipeline,<br><b>not after the breach.</b></p>
+      </div>
+      <div>
+        <p class="eyebrow rv">DevSecOps</p>
+        <h2 class="h2 rv d1" id="ds-h">Code that's safe<br><span class="soft">before it ships.</span></h2>
+        <p class="intro rv d2">I write software and I break it, so I build pipelines that catch problems early.</p>
+        <ul class="checks rv d3">
+          <li><span><strong>SAST and DAST gates</strong> in GitHub Actions, GitLab CI and Jenkins</span></li>
+          <li><span><strong>Dependency, secret and IaC scanning</strong> on every pull request</span></li>
+          <li><span><strong>Python automation</strong> for repeatable security checks and reporting</span></li>
+          <li><span><strong>Threat modelling</strong> against the OWASP Top 10 before features land</span></li>
+          <li><span><strong>Monitoring and SIEM</strong> alerts tied to clear response runbooks</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALLOUT: BUILDER -->
+  <section class="sec" aria-labelledby="bd-h">
+    <div class="wrap split rev">
+      <div>
+        <p class="eyebrow rv">Builder</p>
+        <h2 class="h2 rv d1" id="bd-h">An analyst<br><span class="soft">who ships.</span></h2>
+        <p class="intro rv d2">Most of my tools start as a real problem someone near me has, and end up free on GitHub Pages.</p>
+        <ul class="checks rv d3">
+          <li><span><strong>287+ public repositories</strong> across security, web, mobile and ML</span></li>
+          <li><span><strong>Offline-first PWAs</strong> with multilingual UI in English, Sinhala and Tamil</span></li>
+          <li><span><strong>Chrome extensions</strong> for compliance scanning and workflow automation</span></li>
+          <li><span><strong>Privacy by design:</strong> no tracking, local storage first, minimal data</span></li>
+          <li><span><strong>Next.js, React, Supabase</strong> and static hosting for zero-cost delivery</span></li>
+        </ul>
+      </div>
+      <div class="callout rv">
+        <div class="big" data-count="287">287</div>
+        <p class="big-cap">Repositories public.<br><b>Built in the open.</b></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIELD WORK -->
+  <section class="sec alt" id="field" aria-labelledby="fw-h">
+    <div class="wrap center">
+      <p class="eyebrow rv">Field Work</p>
+      <h2 class="h2 rv d1" id="fw-h">When systems need fixing,<br><span class="soft">I show up.</span></h2>
+      <p class="intro rv d2">Six engagements from real work in DevOps, development, threat analysis, DLP and offensive testing. Customer names stay confidential.</p>
+      <div class="grid g3 field">
+        <article class="card story rv" style="--c:#2997ff">
+          <div class="top"><span class="ico">⚙️</span><span class="kind">DevSecOps</span></div>
+          <h3>The Pipeline That Shipped Secrets</h3>
+          <p class="k">Challenge</p><p>A dev team was merging code with leaked API keys, outdated dependencies and open IaC misconfigurations. Security found them only after release.</p>
+          <p class="k">Approach</p><p>Wired Aikido Security into GitHub Actions for SAST, SCA, secrets and IaC scans on every pull request. Critical findings block the merge. Noise was tuned out so developers trust the alerts.</p>
+          <div class="tags"><span class="tag">Aikido</span><span class="tag">GitHub Actions</span><span class="tag">SAST/SCA</span><span class="tag">Secrets</span></div>
+          <p class="out">✓ Issues caught in the PR, before production</p>
+        </article>
+        <article class="card story rv d1" style="--c:#bf5af2">
+          <div class="top"><span class="ico">🧩</span><span class="kind">Software Development</span></div>
+          <h3>The Attendance Form Nobody Wanted to Fill</h3>
+          <p class="k">Challenge</p><p>Attendance change requests in MintHRM meant the same slow form, filled by hand, again and again.</p>
+          <p class="k">Approach</p><p>Built the MintHRM Attendance Automation System, a browser extension that fills in and submits the requests from a few inputs. It keeps data local and makes no third-party calls.</p>
+          <div class="tags"><span class="tag">JavaScript</span><span class="tag">Chrome Extension</span><span class="tag">Automation</span></div>
+          <p class="out">✓ A repetitive HR chore turned into one click</p>
+        </article>
+        <article class="card story rv d2" style="--c:#ff453a">
+          <div class="top"><span class="ico">🔎</span><span class="kind">Threat Analysis</span></div>
+          <h3>The Alert at the Edge</h3>
+          <p class="k">Challenge</p><p>A managed customer saw suspicious activity across endpoints and needed to know what happened and how far it went.</p>
+          <p class="k">Approach</p><p>Pulled EDR and log telemetry, rebuilt the attack timeline, extracted IOCs and mapped behaviour to MITRE ATT&amp;CK. Delivered a plain-language report with containment steps ranked by priority.</p>
+          <div class="tags"><span class="tag">EDR</span><span class="tag">SIEM</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">IOCs</span></div>
+          <p class="out">✓ A clear scope and an action plan for leadership</p>
+        </article>
+        <article class="card story rv" style="--c:#30d158">
+          <div class="top"><span class="ico">🔐</span><span class="kind">DLP Implementation</span></div>
+          <h3>The Data Nobody Could See</h3>
+          <p class="k">Challenge</p><p>An organisation had no view of where sensitive files went: USB drives, personal email, cloud uploads or print.</p>
+          <p class="k">Approach</p><p>Rolled out Safetica in phases. First audit-only discovery, then data classification, then notify policies, then blocking for high-risk channels, so work never stopped overnight.</p>
+          <div class="tags"><span class="tag">Safetica</span><span class="tag">Classification</span><span class="tag">Insider Risk</span></div>
+          <p class="out">✓ Data flows visible, risky channels controlled</p>
+        </article>
+        <article class="card story rv d1" style="--c:#ff9f0a">
+          <div class="top"><span class="ico">🎯</span><span class="kind">Penetration Testing</span></div>
+          <h3>The Login Page That Said Too Much</h3>
+          <p class="k">Challenge</p><p>A business web application was about to go live, and nobody had tested it the way an attacker would.</p>
+          <p class="k">Approach</p><p>Ran a VAPT covering recon, unauthenticated and authenticated testing against the OWASP Top 10 with Burp Suite and Nmap. Each finding got a CVSS score, proof and a fix, then a retest.</p>
+          <div class="tags"><span class="tag">Burp Suite</span><span class="tag">Nmap</span><span class="tag">OWASP Top 10</span><span class="tag">CVSS</span></div>
+          <p class="out">✓ Vulnerabilities closed and verified before launch</p>
+        </article>
+        <article class="card story rv d2" style="--c:#64d2ff">
+          <div class="top"><span class="ico">📡</span><span class="kind">Attack Surface</span></div>
+          <h3>The Assets Nobody Remembered</h3>
+          <p class="k">Challenge</p><p>Forgotten subdomains, exposed services and expiring certificates were dragging down an organisation's security rating, and its vendors' too.</p>
+          <p class="k">Approach</p><p>Used SecurityScorecard to map the external attack surface and third-party risk, then built a remediation plan ranked by rating impact for IT and leadership.</p>
+          <div class="tags"><span class="tag">SecurityScorecard</span><span class="tag">EASM</span><span class="tag">TPRM</span></div>
+          <p class="out">✓ A clear, ranked path to a better rating</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- LEADERSHIP -->
+  <section class="sec" aria-labelledby="ld-h">
+    <div class="wrap center">
+      <p class="eyebrow rv">Leadership &amp; Community</p>
+      <h2 class="h2 rv d1" id="ld-h">I build communities<br><span class="soft">that build.</span></h2>
+      <p class="intro rv d2">From student clubs to WhatsApp channels for job seekers, I like making it easier for others to get started.</p>
+      <div class="trio">
+        <div class="card rv"><b>VP</b><span>Software Engineering<br>Student Community, SLIIT</span></div>
+        <div class="card rv d1"><b><span data-count="3">3</span></b><span>Club leadership roles<br>at SLIIT</span></div>
+        <div class="card rv d2"><b><span data-count="20">20</span><i>+</i></b><span>Free community tools<br>for Sri Lankan users</span></div>
+      </div>
+      <p class="quote rv" style="text-align:left"><strong>Roles held:</strong> Vice President, Software Engineering Student Community · Co-Associate Secretary, Leo Club of SLIIT · Associate Secretary, MS Club of SLIIT · GitHub Developer Program member · co-runs a jobs and internships channel for nutrition, dietetics and pharma graduates.</p>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section class="sec alt" id="stack" aria-labelledby="st-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Tech Stack</p>
+      <h2 class="h2 rv d1" id="st-h">The stack<br><span class="soft">I work with.</span></h2>
+      <table class="stack rv d2">
+        <tbody>
+          <tr><th>Security</th><td><b>SAST/DAST</b> · Penetration Testing · <b>OWASP Top 10</b> · SIEM · Incident Response · CI/CD Security Gates · Vulnerability Assessment · Threat Modelling</td></tr>
+          <tr><th>Security Platforms</th><td><b>SecurityScorecard</b> · <b>Safetica DLP</b> · <b>ESET PROTECT</b> · CloudDefense.AI · Aikido Security</td></tr>
+          <tr><th>Languages</th><td><b>Python</b> · <b>JavaScript / TypeScript</b> · Java · Kotlin · Go · Rust · C / C++ / C# · Shell / PowerShell · PHP · R</td></tr>
+          <tr><th>Frameworks</th><td><b>React</b> · <b>Next.js</b> · Nuxt.js · NestJS · Express · <b>FastAPI</b> · Flask · React Native · Flutter · Node.js · Electron · GraphQL / REST</td></tr>
+          <tr><th>Cloud &amp; DevOps</th><td><b>AWS</b> · <b>GCP</b> · Azure · <b>Docker</b> · Kubernetes · Terraform · <b>GitHub Actions</b> · GitLab CI · Jenkins · Linux · Airflow · Node-RED</td></tr>
+          <tr><th>NetDevOps</th><td>Network Automation · Firewall Configuration · VPN / Zero Trust · <b>Ansible</b> · YAML · Network Monitoring</td></tr>
+          <tr><th>Data &amp; Databases</th><td><b>PostgreSQL</b> · MySQL · <b>MongoDB</b> · DynamoDB · MS SQL Server · Redis · Supabase · Kafka · Spark</td></tr>
+          <tr><th>ML &amp; Data Science</th><td><b>TensorFlow</b> · <b>PyTorch</b> · Scikit-learn · Pandas · CNNs · MLOps · Jupyter · Data Visualisation</td></tr>
+          <tr><th>Ways of Working</th><td>Git / GitHub · Agile · Scrum · Kanban · Monitoring &amp; Logging · Raspberry Pi / IoT · Technical Writing</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- CREDENTIALS -->
+  <section class="sec" id="credentials" aria-labelledby="cr-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Credentials</p>
+      <h2 class="h2 rv d1" id="cr-h">Credentials that<br><span class="soft">back the work.</span></h2>
+      <div class="grid g4">
+        <div class="card cred rv"><div class="ico">📡</div><h3>Certified Engineer</h3><p class="by">SecurityScorecard</p><span class="st">Active · Sri Lanka</span></div>
+        <div class="card cred rv d1"><div class="ico">🔐</div><h3>Certified Engineer</h3><p class="by">Safetica DLP</p><span class="st">Active · Sri Lanka</span></div>
+        <div class="card cred rv d2"><div class="ico">🛡️</div><h3>Partner Engineer</h3><p class="by">ESET · CloudDefense.AI · Aikido</p><span class="st b">Working with</span></div>
+        <div class="card cred rv d3"><div class="ico">🐙</div><h3>Developer Program</h3><p class="by">GitHub</p><span class="st">Member</span></div>
+      </div>
+      <p class="sub rv">Education</p>
+      <div class="edu">
+        <div class="card rv"><div class="ico">🎓</div><div><h3>BSc (Hons) in Software Engineering</h3><p>Sri Lanka Institute of Information Technology (SLIIT)</p></div></div>
+        <div class="card rv d1"><div class="ico">🎓</div><div><h3>BSc in Information Technology</h3><p>University of Colombo School of Computing (UCSC)</p></div></div>
+      </div>
+      <p class="sub rv">Recognition</p>
+      <div class="ach rv">
+        <span>⭐ Starstruck</span><span>🦈 Pull Shark ×2</span><span>🚀 YOLO</span>
+        <a href="https://orcid.org/0000-0001-7214-794X" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#d2d2d7;background:var(--card);border:1px solid var(--line);padding:9px 15px;border-radius:12px">🔬 ORCID 0000-0001-7214-794X ↗</a>
+      </div>
+      <p class="sub rv">Languages</p>
+      <div class="ach rv"><span>🇱🇰 Sinhala · Native</span><span>🇬🇧 English · Professional</span></div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="sec alt" aria-labelledby="wh-h">
+    <div class="wrap center">
+      <p class="eyebrow rv">Why work with me</p>
+      <h2 class="h2 rv d1" id="wh-h">Not just an analyst.<br><span class="soft">A builder who listens.</span></h2>
+      <div class="grid g3">
+        <div class="card rv"><div class="ico">🧭</div><h3>Both Sides of the Fence</h3><p>I write code and I attack it. That makes my security advice practical for developers and my code safer for users.</p></div>
+        <div class="card rv d1"><div class="ico">🗣️</div><h3>I Explain It Clearly</h3><p>Demos, presentations and reports pitched for the room, whether that's a CISO, a dev team or front-line staff.</p></div>
+        <div class="card rv d2"><div class="ico">🤝</div><h3>Vendor-Neutral Thinking</h3><p>Hands-on with five security platforms, so I recommend the right fit, not the only tool I know.</p></div>
+        <div class="card rv"><div class="ico">⚡</div><h3>I Automate the Boring</h3><p>If I do it twice, I script it. Browser extensions, Python jobs and pipelines that give people their time back.</p></div>
+        <div class="card rv d1"><div class="ico">🔏</div><h3>Privacy by Default</h3><p>My own apps avoid tracking and keep data local first. Sri Lanka's PDPA is a design input, not an afterthought.</p></div>
+        <div class="card rv d2"><div class="ico">🇱🇰</div><h3>Local Context, Global Stack</h3><p>Colombo-based, with tools built for Sri Lankan users and a stack that works anywhere. Open to remote work.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="sec" id="projects" aria-labelledby="pr-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Open Source · Projects</p>
+      <h2 class="h2 rv d1" id="pr-h">Hands-on<br><span class="soft">beyond the day job.</span></h2>
+      <p class="intro rv d2">Free, open tools I've built and published, most of them live on GitHub Pages.</p>
+      <div class="grid g3">
+        <a class="card proj rv" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener"><p class="kind">Chrome Extension · Compliance</p><h3>PDPA Pilot</h3><p>A Sri Lanka PDPA readiness scanner that checks websites for privacy notices, consent and data-handling signals.</p><span class="go">View on GitHub →</span></a>
+        <a class="card proj rv d1" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener"><p class="kind">PWA · Privacy</p><h3>Falcon Perch</h3><p>A privacy-first location app that lets you decide exactly which location an app gets to use.</p><span class="go">View on GitHub →</span></a>
+        <a class="card proj rv d2" href="https://lankatwin.github.io" target="_blank" rel="noopener"><p class="kind">Open Source · Community</p><h3>LankaTwin</h3><p>An open-source web app for Sri Lanka, built in public and open to community feedback and contributions.</p><span class="go">Open site →</span></a>
+        <a class="card proj rv" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener"><p class="kind">PWA · Health</p><h3>My Health</h3><p>A family health app with medication alarms, caregiving and EN/SI/TA support, synced through Supabase.</p><span class="go">View on GitHub →</span></a>
+        <a class="card proj rv d1" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener"><p class="kind">Web App · Education</p><h3>Band Ascent</h3><p>An offline-first IELTS practice trainer, published open-source for students who need it free.</p><span class="go">View on GitHub →</span></a>
+        <a class="card proj rv d2" href="https://getmycv.github.io/CV-Engine" target="_blank" rel="noopener"><p class="kind">Web App · Careers</p><h3>CV Engine</h3><p>A builder for clean, ATS-friendly CVs and cover letters that render straight in the browser.</p><span class="go">Open site →</span></a>
+      </div>
+      <div class="chips rv">
+        <a href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">MintHRM Attendance Automation</a>
+        <a href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">Drive to MEGA</a>
+        <a href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">LMT CM Route Maps</a>
+        <a href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">WM Diagnostics</a>
+        <a href="https://falcon-98.github.io" target="_blank" rel="noopener">Falcon 98</a>
+        <a href="https://codepen.io/Ashen-Wijesingha" target="_blank" rel="noopener">CodePen experiments</a>
+        <a class="all" href="https://github.com/AshenWijesingha?tab=repositories" target="_blank" rel="noopener">All 287+ repositories →</a>
+      </div>
+      <p class="tagline rv">Built for real people with real problems. Not for the portfolio.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec alt contact" id="contact" aria-labelledby="ct-h">
+    <div class="wrap">
+      <p class="eyebrow rv">Let's Talk</p>
+      <h2 class="h2 rv d1" id="ct-h">Ready to secure<br><span class="soft">something together?</span></h2>
+      <p class="intro rv d2">Security assessments, product deployments, training, or a role on your team. I reply within a day.</p>
+      <div class="cgrid">
+        <a class="card cc rv" href="mailto:inbox.ashen@gmail.com"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>Email</h3><p>inbox.ashen@gmail.com</p></a>
+        <a class="card cc rv d1" href="https://www.linkedin.com/in/ashen-wijesingha" target="_blank" rel="noopener"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></div><h3>LinkedIn</h3><p>in/ashen-wijesingha</p></a>
+        <a class="card cc rv d2" href="https://github.com/AshenWijesingha" target="_blank" rel="noopener"><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .3a12 12 0 00-3.8 23.38c.6.12.83-.26.83-.57v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 016 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.21.7.82.58A12 12 0 0012 .3"/></svg></div><h3>GitHub</h3><p>@AshenWijesingha</p></a>
+      </div>
+      <div class="cinfo rv">
+        <span>📍 Colombo, Sri Lanka</span>
+        <a href="https://wa.me/94784464128" target="_blank" rel="noopener">💬 WhatsApp +94 78 446 4128</a>
+        <a href="tel:+94766024625">📞 Office +94 76 602 4625</a>
+      </div>
+      <div class="socials rv">
+        <a href="https://medium.com/@a.d.wijesingha" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42S14.2 15.54 14.2 12s1.52-6.42 3.38-6.42 3.38 2.88 3.38 6.42zM24 12c0 3.17-.53 5.75-1.19 5.75s-1.19-2.58-1.19-5.75.53-5.75 1.19-5.75S24 8.83 24 12z"/></svg></a>
+        <a href="https://codepen.io/Ashen-Wijesingha" target="_blank" rel="noopener" aria-label="CodePen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 2l10 6.5v7L12 22 2 15.5v-7L12 2z"/><path d="M12 22v-6.5M22 8.5l-10 7-10-7M2 15.5l10-7 10 7M12 2v6.5"/></svg></a>
+        <a href="https://orcid.org/0000-0001-7214-794X" target="_blank" rel="noopener" aria-label="ORCID"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0a12 12 0 100 24 12 12 0 000-24zM8.2 18.1H6.7V7.4h1.5v10.7zM7.4 6.3a1 1 0 110-2 1 1 0 010 2zm3 1.1h4c3.8 0 5.5 2.7 5.5 5.4 0 2.9-2.3 5.4-5.5 5.4h-4V7.4zm1.5 1.4v8h2.4c3.4 0 4.2-2.6 4.2-4 0-2.3-1.4-4-4.3-4h-2.3z"/></svg></a>
+        <a href="https://www.instagram.com/ashen_wijesingha" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/ashen.dilshan.96" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Ashen Wijesingha · Securing systems. Shipping software.</span>
+    <nav aria-label="Footer">
+      <a href="https://github.com/AshenWijesingha" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ashen-wijesingha" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://medium.com/@a.d.wijesingha" target="_blank" rel="noopener">Medium</a>
+      <a href="mailto:inbox.ashen@gmail.com">Email</a>
+      <a href="#top">Back to top ↑</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* ---- Starfield ---- */
+  var c = document.getElementById('stars'), ctx = c.getContext('2d'), stars = [], W, H, dpr, mx = 0, my = 0;
+  function size(){
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = c.offsetWidth; H = c.offsetHeight;
+    c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n = Math.round(W * H / 5200); stars = [];
+    for (var i = 0; i < n; i++) stars.push({x:Math.random()*W, y:Math.random()*H, r:Math.random()*1.25+.2, z:Math.random()*.8+.2, t:Math.random()*Math.PI*2, s:Math.random()*.02+.004});
+  }
+  var shoot = null;
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for (var i = 0; i < stars.length; i++){
+      var s = stars[i]; s.t += s.s;
+      if (!reduce){ s.y -= s.z * .12; if (s.y < -2){ s.y = H + 2; s.x = Math.random()*W; } }
+      var a = .35 + Math.sin(s.t) * .3 + s.z * .35;
+      var ox = (mx - W/2) * s.z * .012, oy = (my - H/2) * s.z * .012;
+      ctx.beginPath(); ctx.arc(s.x + ox, s.y + oy, s.r, 0, 6.283);
+      ctx.fillStyle = 'rgba(' + (s.z > .85 ? '170,210,255' : '255,255,255') + ',' + Math.max(0, Math.min(1, a)) + ')'; ctx.fill();
+    }
+    if (!reduce){
+      if (!shoot && Math.random() < .004) shoot = {x:Math.random()*W*.7 + W*.15, y:Math.random()*H*.4, l:0, v:9};
+      if (shoot){
+        shoot.l += 1; var x = shoot.x + shoot.l*shoot.v, y = shoot.y + shoot.l*shoot.v*.45;
+        var g = ctx.createLinearGradient(x, y, x - 90, y - 40); g.addColorStop(0,'rgba(255,255,255,.9)'); g.addColorStop(1,'rgba(41,151,255,0)');
+        ctx.strokeStyle = g; ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(x,y); ctx.lineTo(x-90,y-40); ctx.stroke();
+        if (shoot.l > 45) shoot = null;
+      }
+    }
+    if (heroVisible) requestAnimationFrame(draw);
+  }
+  var heroVisible = true;
+  size(); draw();
+  window.addEventListener('resize', size);
+  window.addEventListener('mousemove', function(e){ mx = e.clientX; my = e.clientY; }, {passive:true});
+  new IntersectionObserver(function(e){ var was = heroVisible; heroVisible = e[0].isIntersecting; if (heroVisible && !was) requestAnimationFrame(draw); }).observe(document.querySelector('.hero'));
+
+  /* ---- Typed terminal ---- */
+  var lines = ['nmap --top-ports 100 attack-surface','run sast --pipeline main','deploy safetica --policy dlp-strict','git push origin open-source'], li = 0, ci = 0, del = false, el = document.getElementById('typed');
+  function type(){
+    var w = lines[li];
+    if (reduce){ el.textContent = w; return; }
+    el.textContent = w.slice(0, ci);
+    if (!del && ci < w.length){ ci++; setTimeout(type, 55 + Math.random()*40); }
+    else if (!del){ del = true; setTimeout(type, 1800); }
+    else if (ci > 0){ ci--; setTimeout(type, 22); }
+    else { del = false; li = (li + 1) % lines.length; setTimeout(type, 350); }
+  }
+  setTimeout(type, 1200);
+
+  /* ---- Reveal + count-up ---- */
+  function count(el){
+    var to = +el.getAttribute('data-count'); if (reduce){ el.textContent = to; return; }
+    var t0 = null, dur = 1600;
+    function step(t){ if (!t0) t0 = t; var p = Math.min(1, (t - t0)/dur), e = 1 - Math.pow(1 - p, 4); el.textContent = Math.round(to * e); if (p < 1) requestAnimationFrame(step); }
+    requestAnimationFrame(step);
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      en.target.querySelectorAll('[data-count]').forEach(count);
+      if (en.target.hasAttribute('data-count')) count(en.target);
+      io.unobserve(en.target);
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+
+  /* ---- Card spotlight ---- */
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('pointermove', function(e){ var r = card.getBoundingClientRect(); card.style.setProperty('--mx', (e.clientX - r.left) + 'px'); card.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
+  });
+
+  /* ---- Nav: active link, progress, mobile ---- */
+  var links = document.querySelectorAll('.links a'), map = {};
+  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+  var so = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if (en.isIntersecting){ links.forEach(function(a){ a.classList.remove('active'); }); var a = map[en.target.id]; if (a) a.classList.add('active'); } });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  Object.keys(map).forEach(function(id){ var s = document.getElementById(id); if (s) so.observe(s); });
+  var prog = document.getElementById('prog');
+  window.addEventListener('scroll', function(){ var h = document.documentElement; prog.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%'; }, {passive:true});
+  var burger = document.getElementById('burger'), mob = document.getElementById('mobile');
+  burger.addEventListener('click', function(){ var o = mob.classList.toggle('open'); burger.setAttribute('aria-expanded', o); burger.textContent = o ? '✕' : '☰'; });
+  mob.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ mob.classList.remove('open'); burger.setAttribute('aria-expanded', false); burger.textContent = '☰'; }); });
+})();
+</script>
+</body>
+</html>
